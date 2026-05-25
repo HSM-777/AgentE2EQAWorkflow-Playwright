@@ -1,0 +1,41 @@
+- generic [ref=e608]:
+  - generic [ref=e609]:
+    - generic [ref=e610]:
+      - generic [ref=e611]:
+        - generic [ref=e612]:
+          - button "Open Menu" [ref=e613] [cursor=pointer]
+          - img "Open Menu" [ref=e614]
+        - generic [ref=e616]: Swag Labs
+        - generic [ref=e619]: "1"
+      - generic [ref=e621]: Your Cart
+    - generic [ref=e623]:
+      - generic [ref=e624]:
+        - generic [ref=e625]: QTY
+        - generic [ref=e626]: Description
+        - generic [ref=e627]:
+          - generic [ref=e628]: "1"
+          - generic [ref=e629]:
+            - link "Sauce Labs Backpack" [ref=e630] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e631]: Sauce Labs Backpack
+            - generic [ref=e632]: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.
+            - generic [ref=e633]:
+              - generic [ref=e634]: $29.99
+              - button "Remove" [ref=e635] [cursor=pointer]
+      - generic [ref=e636]:
+        - button "Go back Continue Shopping" [ref=e637] [cursor=pointer]:
+          - img "Go back" [ref=e638]
+          - text: Continue Shopping
+        - button "Checkout" [ref=e639] [cursor=pointer]
+  - contentinfo [ref=e640]:
+    - list [ref=e641]:
+      - listitem [ref=e642]:
+        - link "Twitter" [ref=e643] [cursor=pointer]:
+          - /url: https://twitter.com/saucelabs
+      - listitem [ref=e644]:
+        - link "Facebook" [ref=e645] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e646]:
+        - link "LinkedIn" [ref=e647] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e648]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy

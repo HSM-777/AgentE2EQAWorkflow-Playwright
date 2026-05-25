@@ -1,0 +1,51 @@
+- generic [ref=e908]:
+  - generic [ref=e909]:
+    - generic [ref=e910]:
+      - generic [ref=e911]:
+        - generic [ref=e912]:
+          - button "Open Menu" [ref=e913] [cursor=pointer]
+          - img "Open Menu" [ref=e914]
+        - generic [ref=e916]: Swag Labs
+        - generic [ref=e919]: "2"
+      - generic [ref=e921]: Your Cart
+    - generic [ref=e923]:
+      - generic [ref=e924]:
+        - generic [ref=e925]: QTY
+        - generic [ref=e926]: Description
+        - generic [ref=e927]:
+          - generic [ref=e928]: "1"
+          - generic [ref=e929]:
+            - link "Sauce Labs Backpack" [ref=e930] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e931]: Sauce Labs Backpack
+            - generic [ref=e932]: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.
+            - generic [ref=e933]:
+              - generic [ref=e934]: $29.99
+              - button "Remove" [ref=e935] [cursor=pointer]
+        - generic [ref=e936]:
+          - generic [ref=e937]: "1"
+          - generic [ref=e938]:
+            - link "Sauce Labs Bike Light" [ref=e939] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e940]: Sauce Labs Bike Light
+            - generic [ref=e941]: A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.
+            - generic [ref=e942]:
+              - generic [ref=e943]: $9.99
+              - button "Remove" [ref=e944] [cursor=pointer]
+      - generic [ref=e945]:
+        - button "Go back Continue Shopping" [ref=e946] [cursor=pointer]:
+          - img "Go back" [ref=e947]
+          - text: Continue Shopping
+        - button "Checkout" [ref=e948] [cursor=pointer]
+  - contentinfo [ref=e949]:
+    - list [ref=e950]:
+      - listitem [ref=e951]:
+        - link "Twitter" [ref=e952] [cursor=pointer]:
+          - /url: https://twitter.com/saucelabs
+      - listitem [ref=e953]:
+        - link "Facebook" [ref=e954] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e955]:
+        - link "LinkedIn" [ref=e956] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e957]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy

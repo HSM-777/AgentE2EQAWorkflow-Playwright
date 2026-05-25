@@ -1,0 +1,41 @@
+- generic [ref=e114]:
+  - generic [ref=e115]:
+    - generic [ref=e116]:
+      - generic [ref=e117]:
+        - generic [ref=e118]:
+          - button "Open Menu" [ref=e119] [cursor=pointer]
+          - img "Open Menu" [ref=e120]
+        - generic [ref=e122]: Swag Labs
+        - generic [ref=e125]: "1"
+      - generic [ref=e127]: Your Cart
+    - generic [ref=e129]:
+      - generic [ref=e130]:
+        - generic [ref=e131]: QTY
+        - generic [ref=e132]: Description
+        - generic [ref=e133]:
+          - generic [ref=e134]: "1"
+          - generic [ref=e135]:
+            - link "Sauce Labs Bolt T-Shirt" [ref=e136] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e137]: Sauce Labs Bolt T-Shirt
+            - generic [ref=e138]: Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.
+            - generic [ref=e139]:
+              - generic [ref=e140]: $15.99
+              - button "Remove" [ref=e141] [cursor=pointer]
+      - generic [ref=e142]:
+        - button "Go back Continue Shopping" [ref=e143] [cursor=pointer]:
+          - img "Go back" [ref=e144]
+          - text: Continue Shopping
+        - button "Checkout" [ref=e145] [cursor=pointer]
+  - contentinfo [ref=e146]:
+    - list [ref=e147]:
+      - listitem [ref=e148]:
+        - link "Twitter" [ref=e149] [cursor=pointer]:
+          - /url: https://twitter.com/saucelabs
+      - listitem [ref=e150]:
+        - link "Facebook" [ref=e151] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e152]:
+        - link "LinkedIn" [ref=e153] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e154]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy

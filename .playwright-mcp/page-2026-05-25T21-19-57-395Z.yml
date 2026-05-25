@@ -1,0 +1,41 @@
+- generic [ref=e753]:
+  - generic [ref=e754]:
+    - generic [ref=e755]:
+      - generic [ref=e756]:
+        - generic [ref=e757]:
+          - button "Open Menu" [ref=e758] [cursor=pointer]
+          - img "Open Menu" [ref=e759]
+        - generic [ref=e761]: Swag Labs
+        - generic [ref=e764]: "1"
+      - generic [ref=e766]: Your Cart
+    - generic [ref=e768]:
+      - generic [ref=e769]:
+        - generic [ref=e770]: QTY
+        - generic [ref=e771]: Description
+        - generic [ref=e781]:
+          - generic [ref=e782]: "1"
+          - generic [ref=e783]:
+            - link "Sauce Labs Bike Light" [ref=e784] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e785]: Sauce Labs Bike Light
+            - generic [ref=e786]: A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.
+            - generic [ref=e787]:
+              - generic [ref=e788]: $9.99
+              - button "Remove" [ref=e789] [cursor=pointer]
+      - generic [ref=e790]:
+        - button "Go back Continue Shopping" [ref=e791] [cursor=pointer]:
+          - img "Go back" [ref=e792]
+          - text: Continue Shopping
+        - button "Checkout" [ref=e793] [cursor=pointer]
+  - contentinfo [ref=e794]:
+    - list [ref=e795]:
+      - listitem [ref=e796]:
+        - link "Twitter" [ref=e797] [cursor=pointer]:
+          - /url: https://twitter.com/saucelabs
+      - listitem [ref=e798]:
+        - link "Facebook" [ref=e799] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e800]:
+        - link "LinkedIn" [ref=e801] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e802]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy

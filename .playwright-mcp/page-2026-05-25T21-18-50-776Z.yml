@@ -1,0 +1,61 @@
+- generic [ref=e290]:
+  - generic [ref=e291]:
+    - generic [ref=e292]:
+      - generic [ref=e293]:
+        - generic [ref=e294]:
+          - button "Open Menu" [ref=e295] [cursor=pointer]
+          - img "Open Menu" [ref=e296]
+        - generic [ref=e298]: Swag Labs
+        - generic [ref=e301]: "3"
+      - generic [ref=e303]: Your Cart
+    - generic [ref=e305]:
+      - generic [ref=e306]:
+        - generic [ref=e307]: QTY
+        - generic [ref=e308]: Description
+        - generic [ref=e309]:
+          - generic [ref=e310]: "1"
+          - generic [ref=e311]:
+            - link "Sauce Labs Backpack" [ref=e312] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e313]: Sauce Labs Backpack
+            - generic [ref=e314]: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.
+            - generic [ref=e315]:
+              - generic [ref=e316]: $29.99
+              - button "Remove" [ref=e317] [cursor=pointer]
+        - generic [ref=e318]:
+          - generic [ref=e319]: "1"
+          - generic [ref=e320]:
+            - link "Sauce Labs Bike Light" [ref=e321] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e322]: Sauce Labs Bike Light
+            - generic [ref=e323]: A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.
+            - generic [ref=e324]:
+              - generic [ref=e325]: $9.99
+              - button "Remove" [ref=e326] [cursor=pointer]
+        - generic [ref=e327]:
+          - generic [ref=e328]: "1"
+          - generic [ref=e329]:
+            - link "Sauce Labs Bolt T-Shirt" [ref=e330] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e331]: Sauce Labs Bolt T-Shirt
+            - generic [ref=e332]: Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.
+            - generic [ref=e333]:
+              - generic [ref=e334]: $15.99
+              - button "Remove" [ref=e335] [cursor=pointer]
+      - generic [ref=e336]:
+        - button "Go back Continue Shopping" [ref=e337] [cursor=pointer]:
+          - img "Go back" [ref=e338]
+          - text: Continue Shopping
+        - button "Checkout" [ref=e339] [cursor=pointer]
+  - contentinfo [ref=e340]:
+    - list [ref=e341]:
+      - listitem [ref=e342]:
+        - link "Twitter" [ref=e343] [cursor=pointer]:
+          - /url: https://twitter.com/saucelabs
+      - listitem [ref=e344]:
+        - link "Facebook" [ref=e345] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e346]:
+        - link "LinkedIn" [ref=e347] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e348]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy
